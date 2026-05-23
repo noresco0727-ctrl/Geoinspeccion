@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <path
+        android:fillColor="@color/secondary"
+        android:pathData="M24,12 L72,12 L72,84 L24,84 Z"/>
+    <path
+        android:fillColor="@color/card_background"
+        android:pathData="M32,20 L64,20 L64,76 L32,76 Z"/>
+    <path
+        android:fillColor="@color/secondary"
+        android:pathData="M38,28 h6 v8 h-6 z M52,28 h6 v8 h-6 z M38,42 h6 v8 h-6 z M52,42 h6 v8 h-6 z M45,62 h6 v14 h-6 z"/>
+    <path
+        android:fillColor="@color/secondary_variant"
+        android:pathData="M44,12 L52,12 L52,20 L44,20 Z"/>
+</vector>
